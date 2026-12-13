@@ -1,12 +1,10 @@
-# Group 20
+# מעבדה 15, קבוצה 20
 
-## Automation and Integrated Systems
-
-### Team Members
+### חברי הקבוצה 
 לינה יארובינסקי - 322871534
 שחר מזרחי - 206505414
 ויקטוריה שמיין - 206940447
 
-### Assignments
+### מטלות:
 - [A01 - Arduino](./A01)
 - [A02 - PID Controller](./A02)
