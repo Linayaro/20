@@ -22,7 +22,7 @@
 
 ## 2. פקודות המפעיל
 
-<table dir="rtl" align="right">
+<table dir="rtl">
 <tr><th>פקודה</th><th>תפקיד</th></tr>
 <tr><td><code>ZERO</code></td><td>איפוס ספירת האנקודר במיקום הנוכחי</td></tr>
 <tr><td><code dir="ltr">SET Kp Ki Kd Angle</code></td><td>הגדרת פרמטרי הבקרה וזווית היעד</td></tr>
@@ -36,7 +36,7 @@
 
 ## 3. פרמטרי הבקרה שנבחרו
 
-<table dir="rtl" align="right">
+<table dir="rtl">
 <tr><th>פרמטר</th><th>בקר P</th><th>בקר PID</th></tr>
 <tr><td>Kp</td><td>10</td><td>8.09</td></tr>
 <tr><td>Ki</td><td>0</td><td>10.11</td></tr>
@@ -80,7 +80,7 @@
 
 במהלך הניסוי מודפסים נתונים בפורמט CSV במרווחים של כ-40 מילישניות.
 
-<table dir="rtl" align="right">
+<table dir="rtl">
 <tr><th>משתנה</th><th>משמעות</th></tr>
 <tr><td>Time</td><td>זמן מתחילת הניסוי בשניות</td></tr>
 <tr><td>Desired</td><td>זווית היעד במעלות</td></tr>
@@ -107,7 +107,7 @@
 
 ## 8. תקלות נפוצות
 
-<table dir="rtl" align="right">
+<table dir="rtl">
 <tr><th>הודעה או מצב</th><th>פעולה נדרשת</th></tr>
 <tr><td dir="ltr"><code>ERROR: Send ZERO first.</code></td><td>הציבו את המטוטלת במצב האנכי העליון והזינו ZERO.</td></tr>
 <tr><td dir="ltr"><code>ERROR: Set PID parameters first.</code></td><td>הגדירו פרמטרי בקרה תקינים באמצעות SET.</td></tr>
@@ -139,7 +139,7 @@
 <li>נתקו את ספק המתח ואת חיבור ה-USB.</li>
 </ol>
 
-## 11. Project Files
+## 11. קובצי הפרויקט
 
 <ul dir="rtl" align="right">
 <li><a href="https://github.com/Linayaro/20/blob/main/A02/PID_GROUP_20.pdf">Final Report (PDF)</a></li>
