@@ -1,3 +1,4 @@
+<div dir="rtl" align="right">
 # מערכת חכמה לבקרת כניסה לקלפי - מעבדה 15, קבוצה 20
 
 **הוראות למפעיל (README) | מימוש פיזי: `PollingGate_Group20_v2.ino`**
@@ -66,3 +67,6 @@
 - לינה יארובינסקי - Lina Yarovinsky
 - שחר מזרחי - Shahar Mizrachi
 - ויקטוריה שמיין - Victoria Shmain
+
+
+</div>
